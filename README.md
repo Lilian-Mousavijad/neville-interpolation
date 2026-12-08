@@ -133,14 +133,30 @@ The program will prompt you to enter the interpolation points and the value at w
 
 You can also evaluate the constructed polynomial at additional points using the resulting coefficient list.
 
+## How to Run
+
+1. Download the repository by clicking **Code → Download ZIP**.
+2. Extract the downloaded ZIP file.
+3. Open a terminal in the extracted project directory.
+4. Run the program:
+
+```bash
+python neville_interpolation.py
+```
+
+The program will prompt you to enter the interpolation points and the value at which the polynomial should be evaluated. It will display the polynomial coefficients and the corresponding evaluated value.
+
+You can also evaluate the constructed polynomial at additional points using the resulting coefficient list.
+
 ## Testing
 
 The implementation includes a test using the polynomial \(f(x)=x^2+1\), with three interpolation points.
 
-After downloading and extracting the repository, open a terminal in the project directory and run:
+To run the test, open a terminal in the project directory and execute:
 
 ```bash
 python -c "from neville_interpolation import test_neville; test_neville()"
 ```
 
+The test verifies that Neville's method correctly reconstructs the polynomial coefficients and evaluates the polynomial at a specified point. It displays the expected and calculated results, along with the test status.
 No external libraries are required to run the test.
