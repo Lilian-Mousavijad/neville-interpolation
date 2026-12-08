@@ -57,7 +57,7 @@ The program is implemented in Python and provides three main functions:
 
 Multiplies a polynomial by \(x\), using its coefficient representation.
 
-The coefficients are stored in ascending order of powers, meaning that the first element represents the constant term, the second represents the coefficient of \(x\), and so on.
+The coefficients are stored in ascending order of powers. This means that the first element represents the constant term, the second represents the coefficient of \(x\), and so on.
 
 ### 2. `cal_polynomial(coefficient, x)`
 
@@ -123,19 +123,10 @@ I also gained experience organizing intermediate calculations, handling numerica
 
 ## How to Run
 
-Clone the repository:
-
-```bash
-git clone https://github.com/Lilian-Mousavijad/neville-interpolation.git
-```
-
-Navigate to the project directory:
-
-```bash
-cd neville-interpolation
-```
-
-Run the program:
+1. Download the repository by clicking **Code → Download ZIP**.
+2. Extract the downloaded ZIP file.
+3. Open a terminal in the extracted project directory.
+4. Run the program:
 
 ```bash
 python neville_interpolation.py
@@ -149,8 +140,10 @@ You can also evaluate the constructed polynomial at additional points using the 
 
 The implementation includes a test using the polynomial \(f(x)=x^2+1\), with three interpolation points.
 
-To run the test:
+After downloading and extracting the repository, open a terminal in the project directory and run:
 
 ```bash
 python -c "from neville_interpolation import test_neville; test_neville()"
 ```
+
+No external libraries are required to run the test.
