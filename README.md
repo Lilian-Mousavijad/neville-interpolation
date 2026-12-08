@@ -32,22 +32,19 @@ $$
 P_{i,i}(x)=y_i
 $$
 
+
 The recursive relation is:
 
 $$
-P_{i,j}(x)=
-\frac{
-(x-x_i)P_{i+1,j}(x)
--
-(x-x_j)P_{i,j-1}(x)
-}{
-x_j-x_i
-}
+P_{i,j}(x) =
+\frac{(x-x_i)P_{i+1,j}(x) - (x-x_j)P_{i,j-1}(x)}
+{x_j-x_i}
 $$
 
-for \(i<j\).
+where \(i<j\).
 
 By repeatedly applying this relation, the method constructs the polynomial that interpolates all the given data points.
+ applying this relation, the method constructs the polynomial that interpolates all the given data points.
 
 ## Implementation
 
